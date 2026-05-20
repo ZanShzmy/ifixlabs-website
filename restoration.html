@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="/1080.ico">
+    <title>iFixLabs | Terms & Conditions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { 
+                        sans: ['Inter', 'sans-serif'], 
+                        display: ['Outfit', 'sans-serif'],
+                        logo: ['Outfit', 'sans-serif']
+                    },
+                    colors: { brand: { black: '#1A122E', purple: '#7C5DFA', 'light-purple': '#F3F0FF' } }
+                }
+            }
+        }
+    </script>
+    <style>
+        .backdrop-blur-xl { backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); }
+        .step-transition { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #7C5DFA; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-white text-brand-black selection:bg-brand-purple selection:text-white">
+
+    <div class="fixed top-0 left-0 w-full z-[48] pointer-events-none bg-white h-[88px] sm:h-[104px]"></div>
+    
+    <nav class="fixed top-0 w-full z-50 px-4 py-6 pointer-events-none">
+        <div class="max-w-6xl mx-auto relative flex justify-between items-center bg-brand-black/95 backdrop-blur-xl border border-white/10 shadow-2xl rounded-2xl px-6 py-3.5 pointer-events-auto">
+            <a href="/" class="flex items-center gap-2 group cursor-pointer hover:opacity-80 transition-opacity">
+                <div class="bg-brand-purple p-1 rounded-lg overflow-hidden transition-transform group-hover:scale-110">
+                    <img src="/1080.ico" alt="iFixLabs Logo" class="w-5 h-5 object-contain">
+                </div>
+                <div class="font-logo font-black tracking-tighter text-xl flex items-baseline gap-0.5">
+                    <span class="text-white">iFix</span>
+                    <span class="text-brand-purple">Labs</span>
+                </div>
+            </a>
+            
+            <div class="hidden md:absolute md:inset-x-0 md:flex md:justify-center pointer-events-none">
+                <div class="flex items-center gap-10 text-[10px] font-black uppercase tracking-[0.2em] text-gray-400 pointer-events-auto">
+                    <a href="/index.html#services" class="hover:text-brand-purple transition-colors">Services</a>
+                    <a href="/index.html#reviews" class="hover:text-brand-purple transition-colors">Reviews</a>
+                    <a href="/index.html#coverage" class="hover:text-brand-purple transition-colors">Coverage</a>
+                </div>
+            </div>
+
+            <div class="flex items-center">
+                <a href="https://wa.me/+60176198047" target="_blank" class="bg-[#25D366] text-white px-4 sm:px-6 py-2 sm:py-2.5 rounded-xl text-[9px] sm:text-[10px] font-black uppercase tracking-[0.15em] sm:tracking-[0.2em] flex items-center gap-1.5 sm:gap-2 transition-all hover:scale-[1.02] active:scale-95 shadow-lg whitespace-nowrap">
+                    <i data-lucide="message-circle" class="w-4 h-4"></i>
+                    <span>WhatsApp Us!</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    
+</body>
+</html>
